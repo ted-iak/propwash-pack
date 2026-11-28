@@ -1449,11 +1449,6 @@ hash = "9b0969e4afbc18124775c008361dc1cfb9a17e49098d93d067b6342a4a54427c"
 metafile = true
 
 [[files]]
-file = "mods/straw-statues.pw.toml"
-hash = "b652886f4b8c32129ea6c33da6914e26a9178453269b9af71f7037007db69516"
-metafile = true
-
-[[files]]
 file = "mods/structory-towers.pw.toml"
 hash = "fd6695e8df74616ed4ccf6366dc44f1cc242a49af9eed857210a72bebdbfdc20"
 metafile = true

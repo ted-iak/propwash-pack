@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 hotfix 1
+- **Straw Statues removed.** Placing or posing a statue crashed the game for everyone nearby.
+  Any statues you had are gone.
+
 ## 1.0.2
 - **New buttons on the inventory screen** (press E): **Survival**, **Creative**, **Clear weather**,
   **Go to player** (pick a name from the list), **HOME** (back to your bed or the world spawn),
