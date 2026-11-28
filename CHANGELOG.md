@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.2 (in testing)
+## 1.0.2
 - **New buttons on the inventory screen** (press E): **Survival**, **Creative**, **Clear weather**,
   **Go to player** (pick a name from the list), **HOME** (back to your bed or the world spawn),
   and **Open to LAN** in your own single-player worlds. No typing commands any more.
