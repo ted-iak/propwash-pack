@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1 (TEST 1 – not released yet)
+- **Create is here!** Build machines with gears, belts, drills and trains. Also **Steam 'n' Rails**
+  (more train tracks and parts) and **Crafts & Additions** (electric motors and wires for Create).
+- **New portal gun: Portalix.** You can see through the portals! Each gun makes one pair of portals.
+  The old portal guns, turrets and long fall boots are gone.
+- **Vein mining:** sneak while mining an ore with a pickaxe to dig out the whole vein.
+- **Drone batteries last twice as long.**
+
 ## 1.0.2 hotfix 1
 - **Straw Statues removed.** Placing or posing a statue crashed the game for everyone nearby.
   Any statues you had are gone.

@@ -1085,6 +1085,21 @@ hash = "837388ba1ad29043be807d0ee4f2ceb9cc98863e03bb82f0f0ba2f4d70699db9"
 metafile = true
 
 [[files]]
+file = "mods/create-fly-crafts-additions-unofficial-port.pw.toml"
+hash = "e493dccfa03928599d684bda1753d51a2786e12faad2a318fd63348c611840cf"
+metafile = true
+
+[[files]]
+file = "mods/create-fly-steam-n-rails-continued.pw.toml"
+hash = "cc55007337f619719d696452d555d9f608c81d5c1ca24023fda799b92a1a88ad"
+metafile = true
+
+[[files]]
+file = "mods/create-fly.pw.toml"
+hash = "9b7a4584bae9ed1306176a5f30b4fdd865245babf4453c1348037549d737108c"
+metafile = true
+
+[[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "26d1ab497ef70c80f9a429872faa0efcc308c36db4e8f42c78325a46b7f4c58c"
 metafile = true
@@ -1369,8 +1384,8 @@ hash = "e64cd0cc4bf4a8ff3733bf9ce4829e62a1e0e726647ecfd3a9b481c0a63791e6"
 metafile = true
 
 [[files]]
-file = "mods/portal-gun-totality.pw.toml"
-hash = "d9545c81889f51c376a16a96247e4fd31a477f85d73ae1ac9e380ff30b199623"
+file = "mods/portalix.pw.toml"
+hash = "14983c883bcd927ca9950dbef1669036fd4bf84817a213e2d0e06896fcff1281"
 metafile = true
 
 [[files]]
@@ -1435,7 +1450,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "54d699d9ba85bb08b9fd3696a11c7449ea1175a118805855143e1c88fa54aa6b"
+hash = "bb4973c272697eed8d5d556420659b04c4f9c146c16b19c6162269e45c78f652"
 metafile = true
 
 [[files]]
@@ -1506,6 +1521,11 @@ metafile = true
 [[files]]
 file = "mods/universal-shops.pw.toml"
 hash = "9b144c8679eb91c2cf80a1f3f2b03fb2eeb2e4116c397d94676d8edf3e5a4f20"
+metafile = true
+
+[[files]]
+file = "mods/veinminer.pw.toml"
+hash = "3ed370b2ba8b1ef35fe36de38fdb8e59cdce01262d1d80d79f3701100146d598"
 metafile = true
 
 [[files]]

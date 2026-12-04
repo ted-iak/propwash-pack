@@ -1,0 +1,13 @@
+name = "Portalix"
+filename = "Portalix-fabric-26.3-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ade61f0d368a08f649fafa83a699f950f2e3999f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9856313
+project-id = 1786970
