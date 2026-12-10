@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1 (TEST 2 – not released yet)
+## 1.1 (TEST 3 – not released yet)
 - **Create is here!** Build machines with gears, belts, drills and trains. Also **Steam 'n' Rails**
   (more train tracks and parts) and **Crafts & Additions** (electric motors and wires for Create).
 - **New portal gun: Portalix.** You can see through the portals! Each gun makes one pair of portals.
@@ -10,6 +10,8 @@
 - **Creative on the server has a list now.** Building blocks, decorations and a starter kit are
   free; machines, valuables and upgrades are built in Survival. Your own single-player worlds
   still have everything.
+- **Animals in Creative:** spawn eggs for farm animals, pets and other friendly mobs, fish and
+  axolotl buckets, water buckets, and the golden and aqua lassos to move them around.
 
 ## 1.0.2 hotfix 1
 - **Straw Statues removed.** Placing or posing a statue crashed the game for everyone nearby.

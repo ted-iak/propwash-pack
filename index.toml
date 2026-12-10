@@ -1166,7 +1166,7 @@ metafile = true
 
 [[files]]
 file = "mods/family_tools-0.2.0.jar"
-hash = "d7f3dc6a196b0cabc37a01367aa59fae562d2b44f0b22e1f1525592cb599e8d1"
+hash = "5b130fd588ef39003e653b221a3cb990d56708c69d20147f2e3cf698aaa88584"
 
 [[files]]
 file = "mods/ferrite-core.pw.toml"

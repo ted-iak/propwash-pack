@@ -1,12 +1,12 @@
 name = "Propwash 26.3 Family FPV"
 author = "ted-iak"
-version = "1.1-test2"
+version = "1.1-test3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9670c8100e4e0e131c7c416072ba77e29a630b9cf95881ce4563e9def1006ea9"
+hash = "f87e842a69063038f3c1492ab3d302621ce09b5d4762cb0fb6199997227ea104"
 
 [versions]
 fabric = "0.20.1"
