@@ -1165,8 +1165,8 @@ hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
 metafile = true
 
 [[files]]
-file = "mods/family_tools-0.2.0.jar"
-hash = "5b130fd588ef39003e653b221a3cb990d56708c69d20147f2e3cf698aaa88584"
+file = "mods/family_tools-0.3.0.jar"
+hash = "7614246c7f854d0925b25ca5a69c880b2193779d0c22cb2c55ae9a0a07907007"
 
 [[files]]
 file = "mods/ferrite-core.pw.toml"
