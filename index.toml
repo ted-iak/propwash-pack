@@ -9,6 +9,10 @@ file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
 [[files]]
+file = "config/Veinminer/settings.json"
+hash = "e7b96938031b0096f1da49d61b28975efe639aa8e0aac3bdc2aef197229966be"
+
+[[files]]
 file = "config/actuallyharvest-common.toml"
 hash = "8daa1bba5f63716488845a1b1809291f41020caec548656ecad2789608b1952d"
 
