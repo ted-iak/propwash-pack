@@ -409,10 +409,6 @@ file = "config/jei/client/recipe-category-sort-order.ini"
 hash = "bf96ff49fc919f23ef061f523e31d1a8361aa515063880187181dc09612efbef"
 
 [[files]]
-file = "config/jei/server/world/default/jei-server.ini"
-hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
-
-[[files]]
 file = "config/lambdynlights.toml"
 hash = "7a3c74a8342cc7abc81903c8ee7b173093e612e04d83557eaf605e8818963352"
 

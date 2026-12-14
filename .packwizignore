@@ -2,3 +2,4 @@ dist/
 README.md
 .packwizignore
 CHANGELOG.md
+server/
