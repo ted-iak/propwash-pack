@@ -1384,8 +1384,8 @@ hash = "e64cd0cc4bf4a8ff3733bf9ce4829e62a1e0e726647ecfd3a9b481c0a63791e6"
 metafile = true
 
 [[files]]
-file = "mods/portalix.pw.toml"
-hash = "14983c883bcd927ca9950dbef1669036fd4bf84817a213e2d0e06896fcff1281"
+file = "mods/portal-gun-totality.pw.toml"
+hash = "d9545c81889f51c376a16a96247e4fd31a477f85d73ae1ac9e380ff30b199623"
 metafile = true
 
 [[files]]
@@ -1450,7 +1450,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "bb4973c272697eed8d5d556420659b04c4f9c146c16b19c6162269e45c78f652"
+hash = "54d699d9ba85bb08b9fd3696a11c7449ea1175a118805855143e1c88fa54aa6b"
 metafile = true
 
 [[files]]

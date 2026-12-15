@@ -1,12 +1,13 @@
 # Changelog
 
-## 1.1 (TEST 6 – not released yet)
+## 1.1 (TEST 7 – not released yet)
 - **Create is here!** Build machines with gears, belts, drills and trains. Also **Steam 'n' Rails**
   (more train tracks and parts) and **Crafts & Additions** (electric motors and wires for Create).
-- **New portal gun: Portalix.** You can see through the portals! Each gun makes one pair of portals.
-  The old portal guns, turrets and long fall boots are gone.
 - **Vein mining:** sneak while mining an ore with a pickaxe to dig out the whole vein.
 - **Drone batteries last twice as long.**
+- **Fire doesn't spread** on the server.
+- **Tesla coils can't hurt players.** Mobs still get zapped.
+- **Lighthouse light removed** (it lagged everyone). Breaking one drops nothing.
 - **Creative on the server has its own inventory and a list.** When you switch to Creative, your
   Survival stuff is kept safe and you get your Creative inventory; switch back and it's all there.
   Building blocks, decorations and a starter kit are free in Creative; machines, valuables and
@@ -14,6 +15,8 @@
   it goes straight to your Survival inventory. Your own single-player worlds still have everything.
 - **Animals in Creative:** spawn eggs for farm animals, pets and other friendly mobs, fish and
   axolotl buckets, water buckets, and the golden and aqua lassos to move them around.
+- **Trains in Creative:** stations, train controls, signals, couplers and the other train parts
+  are free in Creative. You still have to put the train together yourself.
 
 ## 1.0.2 hotfix 1
 - **Straw Statues removed.** Placing or posing a statue crashed the game for everyone nearby.
