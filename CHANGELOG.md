@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1 (TEST 7 – not released yet)
+## 1.1 (2026-12-15)
 - **Create is here!** Build machines with gears, belts, drills and trains. Also **Steam 'n' Rails**
   (more train tracks and parts) and **Crafts & Additions** (electric motors and wires for Create).
 - **Vein mining:** sneak while mining an ore with a pickaxe to dig out the whole vein.

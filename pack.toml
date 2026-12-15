@@ -1,6 +1,6 @@
 name = "Propwash 26.3 Family FPV"
 author = "ted-iak"
-version = "1.1-test7"
+version = "1.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
